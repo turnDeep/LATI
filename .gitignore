@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+
+# Raw and derived image data should stay local.
+data/
+output/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.tif
+*.tiff
+*.bmp
+
+# Offline transfer artifacts can be regenerated with docker save.
+*.tar
+
+# Local development / superseded scripts not needed for the portable package.
+make_report.py
+main_connected_components.py
+main_legacy.py
